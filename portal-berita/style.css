@@ -1,0 +1,49 @@
+/* warna utama */
+.bg-navy {
+  background-color: #0b2545;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+/* banner atas */
+.banner {
+  background: linear-gradient(120deg, #0b2545, #13315c 60%, #1d4e89);
+}
+
+/* card berita */
+.card-berita {
+  border: none;
+  border-top: 4px solid #ffc107;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-berita:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.card-berita .card-title {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.card-berita .card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* sidebar */
+.list-group-item.active {
+  background-color: #13315c;
+  border-color: #13315c;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fff !important;
+}

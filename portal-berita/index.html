@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kabar Kampus ITS</title>
+
+  <!-- bootstrap 5 + icon -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER + NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-newspaper me-1"></i> Kabar Kampus ITS
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#berita">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+        <form class="d-flex" id="formCari">
+          <input class="form-control form-control-sm me-2" type="search" id="inputCari" placeholder="Cari berita...">
+          <button class="btn btn-warning btn-sm" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== BANNER ===== -->
+  <header class="banner text-white py-5">
+    <div class="container">
+      <h1 class="fw-bold">Berita Terkini Seputar Kampus</h1>
+      <p class="mb-0">Info kegiatan, prestasi, dan riset terbaru dari civitas ITS.</p>
+    </div>
+  </header>
+
+  <!-- ===== ISI UTAMA ===== -->
+  <main class="container my-4" id="berita">
+    <div class="row g-4">
+
+      <!-- sidebar kategori -->
+      <aside class="col-lg-3">
+        <div class="card shadow-sm">
+          <div class="card-header bg-navy text-white fw-semibold">
+            <i class="bi bi-tags me-1"></i> Kategori
+          </div>
+          <div class="list-group list-group-flush" id="listKategori">
+            <button class="list-group-item list-group-item-action active" data-kategori="semua">Semua Berita</button>
+            <button class="list-group-item list-group-item-action" data-kategori="akademik">Akademik</button>
+            <button class="list-group-item list-group-item-action" data-kategori="riset">Riset &amp; Inovasi</button>
+            <button class="list-group-item list-group-item-action" data-kategori="prestasi">Prestasi</button>
+            <button class="list-group-item list-group-item-action" data-kategori="kegiatan">Kegiatan</button>
+          </div>
+        </div>
+
+        <div class="card shadow-sm mt-3">
+          <div class="card-body">
+            <h6 class="fw-bold"><i class="bi bi-calendar-event me-1"></i> Agenda Minggu Ini</h6>
+            <ul class="small mb-0 ps-3">
+              <li>Seminar Nasional Teknologi – 10 Des</li>
+              <li>Pameran Karya Mahasiswa – 12 Des</li>
+              <li>Batas KRS Semester Genap – 15 Des</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <!-- konten berita -->
+      <section class="col-lg-9">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h4 class="fw-bold mb-0">Berita Terkini</h4>
+          <span class="badge bg-secondary" id="jumlahBerita"></span>
+        </div>
+
+        <!-- card berita diisi lewat javascript -->
+        <div class="row g-3" id="wadahBerita"></div>
+
+        <p class="text-muted text-center mt-4 d-none" id="pesanKosong">
+          <i class="bi bi-emoji-frown"></i> Berita tidak ditemukan.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <!-- modal buat baca selengkapnya -->
+  <div class="modal fade" id="modalBerita" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="judulModal"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <small class="text-muted" id="tanggalModal"></small>
+          <p class="mt-2 mb-0" id="isiModal"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-dark text-white py-3 mt-5" id="kontak">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div>
+        <div class="fw-semibold">Institut Teknologi Sepuluh Nopember</div>
+        <small class="text-white-50">&copy; 2026 Kabar Kampus ITS. All rights reserved.</small>
+      </div>
+      <div class="mt-2 mt-md-0 small">
+        <a href="#" class="text-white-50 me-3">Kebijakan Privasi</a>
+        <a href="#" class="text-white-50 me-3">Syarat &amp; Ketentuan</a>
+        <a href="#" class="text-white-50">Bantuan</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

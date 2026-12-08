@@ -1,0 +1,44 @@
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* panel kiri pake gradient biru */
+.panel-kiri {
+  background: linear-gradient(160deg, rgba(13, 71, 161, 0.95), rgba(25, 118, 210, 0.85)),
+              repeating-linear-gradient(45deg, #1565c0 0 20px, #1976d2 20px 40px);
+}
+
+.ilustrasi i {
+  font-size: 10rem;
+  opacity: 0.25;
+}
+
+/* kotak form di kanan */
+.kotak-form {
+  width: 100%;
+  max-width: 420px;
+  padding: 0 1rem;
+}
+
+/* garis tipis warna-warni di bawah judul */
+.garis-warna {
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #ffc107, #fd7e14, #dc3545, #6f42c1, #0d6efd);
+  opacity: 0.6;
+}
+
+/* animasi ganti form */
+.muncul {
+  animation: fadeMasuk 0.4s ease;
+}
+
+@keyframes fadeMasuk {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* biar invalid-feedback di input-group tetep keliatan */
+.input-group .invalid-feedback {
+  width: 100%;
+}
